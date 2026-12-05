@@ -18,7 +18,8 @@ export async function loadGuestRegistry() {
 
   // 2. Fetch live backend JSON file (`public/data/guests.json`)
   try {
-    const res = await fetch(`./data/guests.json?v=${Date.now()}`, { cache: 'no-store' });
+    const base = import.meta.env.BASE_URL || './';
+    const res = await fetch(`${base}data/guests.json?v=${Date.now()}`, { cache: 'no-store' });
     if (res.ok) {
       const data = await res.json();
       if (Array.isArray(data?.guests)) {

@@ -23,6 +23,7 @@ import {
   Home,
 } from 'lucide-react';
 import { WEDDING_CONFIG } from '../config/weddingConfig';
+import { CHARACTER_ASSETS } from '../assets/characters';
 import TiltCard3D from './TiltCard3D';
 import CharacterGuideBubble from './CharacterGuideBubble';
 import { AlponaLotusCrest, RoyalCorners, RoyalDivider } from './AlponaDecor';
@@ -441,7 +442,7 @@ export default function WeddingStorybook({ guest, onLock, onOpenVipSanctuary }) 
               <div className="royal-glass-gold relative mx-auto max-w-sm sm:max-w-md lg:max-w-lg overflow-hidden rounded-t-[9rem] sm:rounded-t-[11rem] rounded-b-[1.8rem] sm:rounded-b-[2rem] p-2.5 sm:p-3">
                 <div className="relative overflow-hidden rounded-t-[8.4rem] sm:rounded-t-[10.4rem] rounded-b-[1.4rem] sm:rounded-b-[1.5rem] border border-[#F5E1A4]/35">
                   <img
-                    src="./assets/characters/couple-hero-welcome.jpg"
+                    src={CHARACTER_ASSETS.coupleHeroWelcome}
                     alt={`${couple.groomFullName} and ${couple.brideFullName} 3D Royal Wedding Characters`}
                     className="h-auto w-full object-cover"
                   />
@@ -715,7 +716,7 @@ export default function WeddingStorybook({ guest, onLock, onOpenVipSanctuary }) 
                 <TiltCard3D maxTilt={5}>
                   <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-[#D4AF37]/40">
                     <img
-                      src="./assets/characters/couple-palace-venue.jpg"
+                      src={CHARACTER_ASSETS.couplePalaceVenue}
                       alt="Royal Palace Venue Guided by MD Ashiquzzaman & Deepa Monalisa"
                       className="aspect-[16/10] w-full object-cover"
                     />
@@ -1061,8 +1062,8 @@ export default function WeddingStorybook({ guest, onLock, onOpenVipSanctuary }) 
           <img
             src={
               currentTour.speaker === 'groom'
-                ? './assets/characters/groom-guide.jpg'
-                : './assets/characters/bride-guide.jpg?v=2'
+                ? CHARACTER_ASSETS.groomGuide
+                : CHARACTER_ASSETS.brideGuide
             }
             alt="3D Couple Tour Guide"
             className="h-full w-full object-cover"

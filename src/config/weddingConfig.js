@@ -10,6 +10,8 @@
  * ============================================================================
  */
 
+import { CHARACTER_ASSETS } from '../assets/characters';
+
 export const WEDDING_CONFIG = {
   // 1. COUPLE DETAILS
   couple: {
@@ -170,7 +172,7 @@ export const WEDDING_CONFIG = {
       mapUrl: 'https://maps.google.com/?q=Senakunja+Dhaka',
       dressCode: 'Turmeric Gold, Marigold & Festive Traditional',
       accent: 'amber',
-      sceneImage: './assets/characters/couple-holud-dance.jpg',
+      sceneImage: CHARACTER_ASSETS.coupleHoludDance,
       guideSpeaker: 'bride',
       guideMessage:
         '“Assalamu Alaikum! Join us with your family for a warm evening of artistic Mehendi, marigold traditions, and joyful family celebration.”',
@@ -195,7 +197,7 @@ export const WEDDING_CONFIG = {
       mapUrl: 'https://maps.google.com/?q=Radisson+Blu+Dhaka+Water+Garden',
       dressCode: 'Royal Crimson, Ivory Sherwani & Elegant Traditional',
       accent: 'crimson',
-      sceneImage: './assets/characters/couple-hero-welcome.jpg',
+      sceneImage: CHARACTER_ASSETS.coupleHeroWelcome,
       guideSpeaker: 'groom',
       guideMessage:
         '“22 January is the most sacred day of our lives — our Akd & Nikah. Please join us with your entire family and bless our union with your du’as.”',
@@ -220,7 +222,7 @@ export const WEDDING_CONFIG = {
       mapUrl: 'https://maps.google.com/?q=InterContinental+Dhaka',
       dressCode: 'Regal Evening Attire • Champagne, Emerald & Gold',
       accent: 'gold',
-      sceneImage: './assets/characters/couple-palace-venue.jpg',
+      sceneImage: CHARACTER_ASSETS.couplePalaceVenue,
       guideSpeaker: 'bride',
       guideMessage:
         '“We are deeply honored to welcome you and your loved ones to our Sunnah Walima Banquet — celebrating gratitude, unity, and new beginnings.”',

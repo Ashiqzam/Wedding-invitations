@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import { Sparkles, Heart, ArrowRight, MailOpen, Star, Lock } from 'lucide-react';
 import { WEDDING_CONFIG } from '../config/weddingConfig';
+import { CHARACTER_ASSETS } from '../assets/characters';
 import TiltCard3D from './TiltCard3D';
 import { RoyalCorners, RoyalDivider } from './AlponaDecor';
 
@@ -106,7 +107,7 @@ export default function BrideVipSanctuary({ onEnterStorybook, onLock }) {
                 <RoyalCorners />
                 <div className="relative overflow-hidden rounded-[1.4rem] sm:rounded-[1.5rem]">
                   <img
-                    src="./assets/characters/couple-vip-secret.jpg"
+                    src={CHARACTER_ASSETS.coupleVipSecret}
                     alt="MD Ashiquzzaman and Deepa Monalisa 3D Starlight Fairytale Portrait"
                     className="h-auto w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                   />

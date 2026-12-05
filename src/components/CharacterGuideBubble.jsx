@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles } from 'lucide-react';
 import { WEDDING_CONFIG } from '../config/weddingConfig';
+import { CHARACTER_ASSETS } from '../assets/characters';
 
 /**
  * CharacterGuideBubble
@@ -18,8 +19,8 @@ export default function CharacterGuideBubble({
 }) {
   const isGroom = speaker === 'groom';
   const avatarSrc = isGroom
-    ? './assets/characters/groom-guide.jpg'
-    : './assets/characters/bride-guide.jpg?v=2';
+    ? CHARACTER_ASSETS.groomGuide
+    : CHARACTER_ASSETS.brideGuide;
   const speakerName = isGroom
     ? WEDDING_CONFIG.couple.groomFirstName
     : WEDDING_CONFIG.couple.brideFirstName;
