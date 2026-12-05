@@ -1,0 +1,71 @@
+{
+  "_instructions": "BACKEND GUEST ACCESS KEY REGISTRY — Add, edit, or remove individual guests here. Each guest gets their own unique passKey. Set withFamily: true to invite them with their family. Push this file to GitHub to update live keys.",
+  "guests": [
+    {
+      "passKey": "MY-QUEEN",
+      "guestName": "Deepa Monalisa",
+      "withFamily": false,
+      "familyLabel": "",
+      "badge": "My Forever Queen • Secret Gift",
+      "seats": 2,
+      "invitedEvents": ["holud", "nikah", "walima"],
+      "personalNote": "Assalamu Alaikum my love — every glowing lantern, every star, and every note of music in this world was built as a wedding gift for you, Deepa.",
+      "isBrideVIP": true
+    },
+    {
+      "passKey": "FOREVER-US",
+      "guestName": "Deepa Monalisa",
+      "withFamily": false,
+      "familyLabel": "",
+      "badge": "My Forever Queen • Secret Gift",
+      "seats": 2,
+      "invitedEvents": ["holud", "nikah", "walima"],
+      "personalNote": "Assalamu Alaikum my love — every glowing lantern, every star, and every note of music in this world was built as a wedding gift for you, Deepa.",
+      "isBrideVIP": true
+    },
+    {
+      "passKey": "ROYAL-01",
+      "guestName": "Mr. & Mrs. Rahman",
+      "withFamily": true,
+      "familyLabel": "& Beloved Family",
+      "badge": "Royal VIP Family",
+      "seats": 4,
+      "invitedEvents": ["holud", "nikah", "walima"],
+      "personalNote": "Assalamu Alaikum! Your du'as and blessings mean the world to us. We warmly invite you along with your entire family to grace every ceremony of our Nikah & celebrations.",
+      "isBrideVIP": false
+    },
+    {
+      "passKey": "FRIEND-24",
+      "guestName": "Tanvir Hasan",
+      "withFamily": true,
+      "familyLabel": "& Family",
+      "badge": "Dear Friend & Inner Circle",
+      "seats": 2,
+      "invitedEvents": ["holud", "nikah", "walima"],
+      "personalNote": "Assalamu Alaikum brother! Our wedding celebration will never be complete without your energy, laughter, and warm presence alongside your family.",
+      "isBrideVIP": false
+    },
+    {
+      "passKey": "FAMILY-22",
+      "guestName": "Mr. Mahmudul Islam",
+      "withFamily": true,
+      "familyLabel": "& Beloved Family",
+      "badge": "Honored Family Elder",
+      "seats": 5,
+      "invitedEvents": ["holud", "nikah", "walima"],
+      "personalNote": "Assalamu Alaikum! Seeking your heartfelt prayers and honored presence with your entire family as MD Ashiquzzaman & Deepa Monalisa begin their new chapter on 22 January.",
+      "isBrideVIP": false
+    },
+    {
+      "passKey": "GUEST-99",
+      "guestName": "Mr. Kamrul Ahsan",
+      "withFamily": true,
+      "familyLabel": "& Family",
+      "badge": "Grand Walima Honored Guest",
+      "seats": 2,
+      "invitedEvents": ["walima"],
+      "personalNote": "Assalamu Alaikum! We are deeply honored to invite you and your family to share in the joy and blessings of our Grand Walima Reception.",
+      "isBrideVIP": false
+    }
+  ]
+}

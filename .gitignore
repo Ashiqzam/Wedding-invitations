@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+# Keep raw source reference photos local & private (generated 3D characters live in public/assets/characters/)
+Image/

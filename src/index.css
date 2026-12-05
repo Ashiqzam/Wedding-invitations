@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel Decorative", Georgia, serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --color-obsidian: #120408;
+  --color-royal-crimson: #5B0E1D;
+  --color-crimson-deep: #2D0610;
+  --color-gold-pure: #D4AF37;
+  --color-gold-champagne: #F5E1A4;
+  --color-gold-antique: #9E7B28;
+  --color-ivory-warm: #FAF3E0;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #120408;
+    color: #faf3e0;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Royal Gold Foil Shimmer Text */
+.text-gold-gradient {
+  background: linear-gradient(
+    110deg,
+    #b68d2c 0%,
+    #f7e4a8 25%,
+    #d4af37 50%,
+    #fff4cf 75%,
+    #b68d2c 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 6s linear infinite;
+}
+
+@keyframes goldShimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 220% center;
+  }
+}
+
+/* Ornate Glassmorphism Royal Card */
+.royal-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(61, 10, 22, 0.72) 0%,
+    rgba(24, 5, 11, 0.86) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(245, 225, 164, 0.22);
+}
+
+.royal-glass-gold {
+  background: linear-gradient(
+    145deg,
+    rgba(212, 175, 55, 0.14) 0%,
+    rgba(42, 8, 16, 0.85) 100%
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(245, 225, 164, 0.42);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.55),
+    0 0 36px rgba(212, 175, 55, 0.14),
+    inset 0 1px 0 rgba(255, 244, 207, 0.35);
+}
+
+/* Heritage Subtle Alpona Lattice Overlay */
+.alpona-pattern {
+  background-image: radial-gradient(
+      rgba(212, 175, 55, 0.1) 1px,
+      transparent 1px
+    ),
+    radial-gradient(rgba(212, 175, 55, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+  background-position: 0 0, 18px 18px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #120408;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #9e7b28, #d4af37, #7a5c1b);
+  border-radius: 9999px;
+}
+
+/* Floating 3D Character gentle motion */
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+/* Music Equalizer Bars */
+@keyframes eqPulse {
+  0%,
+  100% {
+    transform: scaleY(0.25);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar {
+  transform-origin: bottom;
+  animation: eqPulse 0.9s ease-in-out infinite;
+}
